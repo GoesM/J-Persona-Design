@@ -1,0 +1,5 @@
+* text=auto
+*.png binary
+*.ico binary
+*.zip binary
+references/16personalities/*.svg whitespace=-blank-at-eof

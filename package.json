@@ -1,0 +1,1 @@
+{"name":"j-persona-kit","version":"0.2.0","private":true,"description":"J人事务所 · 16Personalities reference artwork adaptation","scripts":{"export":"electron scripts/export.cjs"}}
