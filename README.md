@@ -80,3 +80,10 @@ WebView 使用与上面相同的本地 HTML/JS 资源，启用 JavaScript。原�
 其他工作区安装 Electron 后可用 `npm run export`。运行时本身零外部依赖；导出脚本需要 Electron。`.cache` 是本地导出缓存，不属于发布资源。
 
 初版检查覆盖全部 8×6 角色状态渲染，以及 1440px、390px 页面无横向溢出。PNG/ICO 在 Electron 下导出；尚未在 Android 真机和 Windows 安装后的启动器中验收。未改动两个 APP 的代码或现有发布包。
+
+
+## 桌宠动作 1.0.0
+
+新增八位角色分肢动作资源，见 [pet/README.md](pet/README.md)。拖动行走、新增记录反馈和完成庆祝由日程app桌宠触发；此资源与原0.2.0六态轻量组件分开版本维护。
+
+[下载桌宠动作资源 1.0.0](https://github.com/GoesM/J-Persona-Design/releases/tag/pet-v1.0.0) · [发布说明](release/pet-1.0.0.md)。完整桌宠程序随日程 APP 1.8.0 发布，本仓库维护形象、动作与导出资源。
